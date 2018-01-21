@@ -25,7 +25,7 @@ More comprehensive taxonomy you can find on wikipedia (https://en.wikipedia.org/
 
 ## Basic
 **[Neural networks demystified - Welch Labs]**
-Neural nets demystified is decent and simple series on Youtube made by Welch Labs. It captures basic mathematical principles behind feed forward neural networks. There is also source code corresponding to video.
+is decent and simple series on Youtube made by Welch Labs. It captures basic mathematical principles behind feed forward neural networks. There is also source code corresponding to video.
 
 Series:https://www.youtube.com/watch?v=bxe2T-V8XRs&list=PLiaHhY2iBX9hdHaRr6b7XevZtgZRa1PoU
 
