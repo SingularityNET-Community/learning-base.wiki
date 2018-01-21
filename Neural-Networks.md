@@ -33,7 +33,7 @@ Series:https://www.youtube.com/watch?v=bxe2T-V8XRs&list=PLiaHhY2iBX9hdHaRr6b7Xev
 Code:https://github.com/stephencwelch/Neural-Networks-Demystified
 
 ## Intermediate
-**Wildml - blog**
+**[Wildml - blog]**
 Very nice blog by Denny Britz, former Google brain team member. Below are listed implementation tutorials for feed forward and recurrent neural nets but check the blog itself, it is quite decent source of other NN and ML information.
 
 Feedforward NN: http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/
