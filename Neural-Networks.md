@@ -24,7 +24,7 @@ And Recurrent neural networks that have loops. Part of information travels in on
 More comprehensive taxonomy you can find on wikipedia (https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks) but some of most interesting networks we will try to keep in  [Neural Nets ZOO](#neural-nets-zoo)
 
 ## Basic
-**Neural networks demystified**
+**Neural networks demystified - Welch Labs**
 
 Neural nets demystified is decent and simple series on Youtube made by Welch Labs. It captures basic mathematical principles behind feed forward neural networks. There is also source code corresponding to video.
 
@@ -33,7 +33,12 @@ Series:https://www.youtube.com/watch?v=bxe2T-V8XRs&list=PLiaHhY2iBX9hdHaRr6b7Xev
 Code:https://github.com/stephencwelch/Neural-Networks-Demystified
 
 ## Intermediate
-tbd
+**Wildml - blog**
+Very nice blog by Denny Britz, former Google brain team member. Below are listed implementation tutorials for feed forward and recurrent neural nets but check the blog itself, it is quite decent source of other NN and ML information.
+
+Feedforward NN: http://www.wildml.com/2015/09/implementing-a-neural-network-from-scratch/
+
+Reccurent NN: http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/
 
 ## Hard
 tbd
