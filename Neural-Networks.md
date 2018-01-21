@@ -12,7 +12,7 @@ Materials are divided into into four categories **Basic**, **Intermediate**, **H
 - [Neural Nets ZOO](#neural-nets-zoo)
 
 ## Basic
-tbd
+https://www.youtube.com/watch?v=T647CGsuOVU
 
 ## Intermediate
 tbd
