@@ -21,7 +21,7 @@ and **recurrent** neural networks that have loops inside. Part of information tr
 
 ![Recurrent Neural network](https://cdn-images-1.medium.com/max/1600/1*V2W4TCmTj2h1CE7I-DngPw.png)
 
-More comprehensive taxonomy you can find on wikipedia (https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks) but some of most interesting networks we will try to keep in  [Neural Nets ZOO](#neural-nets-zoo)
+More comprehensive taxonomy you can find on wikipedia (https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks) but some of most interesting networks we try to keep in  [Neural Nets ZOO](#neural-nets-zoo)
 
 ## Basic
 **[Neural networks demystified - Welch Labs]**
