@@ -5,6 +5,12 @@ Neural nets should be part of machine learning section, but because it is one of
 
 Materials are divided into into three categories **Basic**, **Intermediate**, **Hard** and **Ultra**
 
+- [Basic](#basic)
+- [Intermediate](#intermediate)
+- [Hard](#hard)
+- [Ultra](#ultra)
+- [Neural Nets ZOO](#neural-nets-zoo)
+
 ## Basic
 tbd
 
