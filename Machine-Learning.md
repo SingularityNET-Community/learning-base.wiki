@@ -1,7 +1,19 @@
 # Machine Learning
-- [one](##one)
-- [two](##two)
-- [dri](##dri)
+Table of Contents
+
+Headers
+Emphasis
+Lists
+Links
+Images
+Code and Syntax Highlighting
+Tables
+Blockquotes
+Inline HTML
+Horizontal Rule
+Line Breaks
+YouTube Videos
+TeX Mathematical Formulae
 
 ## One
 There are two ways to create links.
