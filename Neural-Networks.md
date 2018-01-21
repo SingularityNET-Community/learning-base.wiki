@@ -11,7 +11,8 @@ Neural nets should be part of machine learning section, but because it is one of
 
 Materials are divided into into four categories **Basic**, **Intermediate**, **Hard** and **Ultra**
 
-**Basic Classification**
+**Basic NN Classification**
+
 Although, there are probably hundreds of neural network types nowadays we will start with the most basic division into feed forward neural nets, where the information spreads just in one direction (similar architecture is e.g. in human cerebellum)
 
 ![Feed forward network](https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Multi-Layer_Neural_Network-Vector-Blank.svg/400px-Multi-Layer_Neural_Network-Vector-Blank.svg.png)
@@ -19,6 +20,8 @@ Although, there are probably hundreds of neural network types nowadays we will s
 And Recurrent neural networks that have loops. Part of information travels in one direction and other part is fed back via loop (those are presented e.g. in Neocortex)
 
 ![Recurrent Neural network](https://cdn-images-1.medium.com/max/1600/1*V2W4TCmTj2h1CE7I-DngPw.png)
+
+More comprehensive taxonomy you can find on wikipedia (https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks) but some of most interesting networks we will try to keep in  [Neural Nets ZOO](#neural-nets-zoo)
 
 ## Basic
 **Neural networks demystified**
