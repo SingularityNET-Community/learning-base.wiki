@@ -13,12 +13,12 @@ Materials are divided into into four categories **Basic**, **Intermediate**, **H
 
 ## Basic
 **Neural networks demystified**
-<br />Neural nets demystified is decent and simple series on Youtube made by Welch Labs. There is also source code corresponding to these videos <br />
-<br />Series:https://www.youtube.com/watch?v=bxe2T-V8XRs&list=PLiaHhY2iBX9hdHaRr6b7XevZtgZRa1PoU <br />
-<br />Code:https://github.com/stephencwelch/Neural-Networks-Demystified <br />
-taday
+Neural nets demystified is decent and simple series on Youtube made by Welch Labs. There is also source code corresponding to these videos
 
-a tady
+Series:https://www.youtube.com/watch?v=bxe2T-V8XRs&list=PLiaHhY2iBX9hdHaRr6b7XevZtgZRa1PoU
+
+Code:https://github.com/stephencwelch/Neural-Networks-Demystified
+
 ## Intermediate
 tbd
 
